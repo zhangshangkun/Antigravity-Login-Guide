@@ -169,7 +169,7 @@
 
 ![微信群二维码](./images/wechat-group-qr.png)
 
-> 若二维码过期（7 天有效），可联系客服获取最新入群二维码。
+> 微信群「AI 订阅群2」，二维码 7 天内（12 月 15 日前）有效；若过期，可联系客服获取最新入群二维码。
 
 ### 💬 QQ
 
@@ -186,6 +186,32 @@
 👉 **https://wzyp.cn/shop/luocen**
 
 店铺内含 Claude、GPT、Gemini、Grok、Codex 等多种订阅与成品号服务，自动发货，价格透明。
+
+### 🔵 Gemini 订阅 / 账号商品
+
+> 与本教程直接相关的 Gemini 商品（反重力 Antigravity 可用），价格以店铺实时页面为准，商品名可点击直达详情。
+
+**官方正价代充**（卡充自助充值，质保一个月订阅，可开票）
+
+| 商品 | 价格 |
+| --- | --- |
+| [Gemini Pro 官方代充【菲区卡充自助充值】](https://wzyp.cn/item/kovt51) | **¥150** |
+| [Gemini Pro 官方代充【日区卡充自助充值】](https://wzyp.cn/item/2m1111) | **¥155** |
+| [Gemini Pro 官方代充【美区卡充自助充值】](https://wzyp.cn/item/xpzbc6) | **¥160** |
+| [Gemini Ultra 5X 官方代充【日区卡充自助充值】](https://wzyp.cn/item/l765eq) | **¥740** |
+| [Gemini Ultra 5X 官方代充【美区卡充自助充值】](https://wzyp.cn/item/2dukdt) | **¥820** |
+| [Gemini Ultra 20X 官方代充【美区卡充自助充值】](https://wzyp.cn/item/4jl5y2) | **¥1,600** |
+
+**成品号 / 自助开通**
+
+| 商品 | 价格 |
+| --- | --- |
+| [Gemini Pro 3个月会员自助开通CDK1次（协议开通不质保订阅）](https://wzyp.cn/item/94hnzy) | **¥17** |
+| [Gemini 代开3个月 可以使用 Gemini 4 模型（仅开通，风险未知，掉了无售后）](https://wzyp.cn/item/uufbyn) | **¥26.8** |
+| [Gemini 白号成品号｜已过 18+ 免改区｜包反重力 Antigravity 可用｜带 RT 带 2FA](https://wzyp.cn/item/r3hgbs) | **¥47** |
+| [Gemini Pro 3个月反重力成品号带RT（协议开通不质保订阅）](https://wzyp.cn/item/zgke85) | **¥65** |
+
+> ⚠️ 成品号类商品收到后请**第一时间修改密码**；协议开通类不质保订阅掉线，购前请看清商品说明。
 
 ---
 

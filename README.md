@@ -44,7 +44,7 @@
 
 ### 1.2 下载 Antigravity Tools
 
-下载链接：https://github.com/lbjiaq/Antigravity-Manager/releases
+下载链接：https://github.com/lbjlaq/Antigravity-Manager/releases
 
 操作步骤：
 
